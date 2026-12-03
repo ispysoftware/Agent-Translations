@@ -546,6 +546,7 @@
   "addserver": "Szerver hozzáadása",
   "addserverinfo": "A szerver csatlakoztatásához telepítse az <a href=\"#\" onclick=\"helpers.goWebsite('download',event)\">Agent DVR Server</a> szoftvert a számítógépére. Használja a helyi felületet (általában itt: http://localhost:8090). Kattintson a szerver menü ikonra <i class=\"fa fa-server\"></i>, majd a <b class=\"remote-access\">Távoli hozzáférés</b> opcióra. A kliens számítógépekre nem szükséges Agent DVR telepítése.",
   "adjustments": "Beállítások",
+  "adminonly": "Csak az admin felhasználók használhatják ezt a funkciót",
   "advanced": "Haladó",
   "advancedsettings": "Speciális beállítások",
   "advancedsettingshelp": "Kattintson a speciális beállítások megjelenítéséhez/elrejtéséhez",

@@ -2085,6 +2085,7 @@
     "noimage": "이미지가 없습니다",
     "nolicense": "무료 (개인, 로컬 사용 전용)",
     "nopathsallowed": "경로 허용 안 됨",
+    "nopermission": "이 작업을 수행할 권한이 없습니다",
     "notfound": "찾을 수 없음",
     "nothingtodisplay": "표시할 항목 없음",
     "notsubscribed": "구독 안 됨",

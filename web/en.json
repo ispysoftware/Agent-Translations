@@ -546,6 +546,7 @@
   "addserver": "Add a Server",
   "addserverinfo": "To connect your server, install <a href=\"#\" onclick=\"helpers.goWebsite('download',event)\">Agent DVR Server</a> on your computer. Access the local UI (usually at http://localhost:8090). Click on the server menu icon <i class=\"fa fa-server\"></i> and <b>Remote Access</b>. You do not need to install Agent DVR on client computers.",
   "adjustments": "Adjustments",
+  "adminonly": "Only admin users can use this feature",
   "advanced": "Advanced",
   "advancedsettings": "Advanced Settings",
   "advancedsettingshelp": "Click to show/hide advanced settings",

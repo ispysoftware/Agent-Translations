@@ -546,6 +546,7 @@
   "addserver": "सर्वर जोड़ें",
   "addserverinfo": "अपने सर्वर को कनेक्ट करने के लिए, अपने कंप्यूटर पर <a href=\"#\" onclick=\"helpers.goWebsite('download',event)\">Agent DVR Server</a> इंस्टॉल करें। स्थानीय UI (आमतौर पर http://localhost:8090 पर) तक पहुंचें। सर्वर मेनू आइकन <i class=\"fa fa-server\"></i> और <b>Remote Access</b> पर क्लिक करें। आपको क्लाइंट कंप्यूटरों पर Agent DVR इंस्टॉल करने की आवश्यकता नहीं है।",
   "adjustments": "समायोजन",
+  "adminonly": "केवल व्यवस्थापक उपयोगकर्ता इस सुविधा का उपयोग कर सकते हैं",
   "advanced": "उन्नत",
   "advancedsettings": "उन्नत सेटिंग्स",
   "advancedsettingshelp": "उन्नत सेटिंग्स दिखाने/छिपाने के लिए क्लिक करें",

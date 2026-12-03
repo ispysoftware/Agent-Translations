@@ -546,6 +546,7 @@
   "addserver": "افزودن یک سرور",
   "addserverinfo": "برای اتصال سرور خود، <a href=\"#\" onclick=\"helpers.goWebsite('download',event)\">Agent DVR Server</a> را روی کامپیوتر خود نصب کنید. به رابط کاربری محلی (معمولاً در http://localhost:8090) مراجعه کنید. روی آیکون منوی سرور <i class=\"fa fa-server\"></i> و <b>Remote Access</b> کلیک کنید. نیازی به نصب Agent DVR روی کامپیوترهای کلاینت نیست.",
   "adjustments": "تنظیمات",
+  "adminonly": "تنها کاربران مدیر می‌توانند از این قابلیت استفاده کنند",
   "advanced": "پیشرفته",
   "advancedsettings": "تنظیمات پیشرفته",
   "advancedsettingshelp": "برای نمایش/مخفی کردن تنظیمات پیشرفته کلیک کنید",

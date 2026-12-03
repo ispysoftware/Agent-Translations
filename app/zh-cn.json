@@ -2085,6 +2085,7 @@
     "noimage": "无图像",
     "nolicense": "免费（仅限个人本地使用）",
     "nopathsallowed": "不允许路径",
+    "nopermission": "您没有权限执行此操作",
     "notfound": "未找到",
     "nothingtodisplay": "无可显示内容",
     "notsubscribed": "未订阅",

@@ -546,6 +546,7 @@
   "addserver": "إضافة خادم",
   "addserverinfo": "لتوصيل الخادم الخاص بك، قم بتثبيت <a href=\"#\" onclick=\"helpers.goWebsite('download',event)\">Agent DVR Server</a> على جهاز الكمبيوتر الخاص بك. قم بالدخول إلى واجهة المستخدم المحلية (عادةً عبر http://localhost:8090). انقر فوق أيقونة قائمة الخادم <i class=\"fa fa-server\"></i> ثم <b>Remote Access</b>. لا تحتاج إلى تثبيت Agent DVR على أجهزة الكمبيوتر العميلة.",
   "adjustments": "التعديلات",
+  "adminonly": "يمكن فقط لمستخدمي المسؤول استخدام هذه الميزة",
   "advanced": "متقدم",
   "advancedsettings": "الإعدادات المتقدمة",
   "advancedsettingshelp": "انقر لإظهار/إخفاء الإعدادات المتقدمة",

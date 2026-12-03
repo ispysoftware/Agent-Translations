@@ -546,6 +546,7 @@
   "addserver": "Thêm máy chủ",
   "addserverinfo": "Để kết nối máy chủ của bạn, hãy cài đặt <a href=\"#\" onclick=\"helpers.goWebsite('download',event)\">Agent DVR Server</a> trên máy tính của bạn. Truy cập giao diện UI cục bộ (thường tại http://localhost:8090). Nhấp vào biểu tượng menu máy chủ <i class=\"fa fa-server\"></i> và <b>Remote Access</b>. Bạn không cần phải cài đặt Agent DVR trên các máy tính khách.",
   "adjustments": "Điều chỉnh",
+  "adminonly": "Chỉ người dùng quản trị viên mới có thể sử dụng tính năng này",
   "advanced": "Nâng cao",
   "advancedsettings": "Cài đặt nâng cao",
   "advancedsettingshelp": "Nhấp để ẩn/hiện các cài đặt nâng cao",

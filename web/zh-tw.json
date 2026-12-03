@@ -546,6 +546,7 @@
   "addserver": "新增伺服器",
   "addserverinfo": "若要連線您的伺服器，請在您的電腦上安裝 <a href=\"#\" onclick=\"helpers.goWebsite('download',event)\">Agent DVR Server</a>。開啟本機介面（通常為 http://localhost:8090），點選伺服器選單圖示 <i class=\"fa fa-server\"></i>，然後選擇<b>遠端存取</b>。用戶端電腦無需安裝 Agent DVR。",
   "adjustments": "調整項目",
+  "adminonly": "只有管理員使用者可以使用此功能",
   "advanced": "進階",
   "advancedsettings": "進階設定",
   "advancedsettingshelp": "點擊以顯示/隱藏進階設定",

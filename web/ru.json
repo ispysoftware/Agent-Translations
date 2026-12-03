@@ -546,6 +546,7 @@
   "addserver": "Добавить сервер",
   "addserverinfo": "Чтобы подключить ваш сервер, установите <a href=\"#\" onclick=\"helpers.goWebsite('download',event)\">Agent DVR Server</a> на свой компьютер. Откройте локальный интерфейс (обычно по адресу http://localhost:8090). Нажмите на значок меню сервера <i class=\"fa fa-server\"></i> и выберите <b>Remote Access</b>. Вам не нужно устанавливать Agent DVR на клиентские компьютеры.",
   "adjustments": "Настройки",
+  "adminonly": "Только администраторы могут использовать эту функцию",
   "advanced": "Дополнительно",
   "advancedsettings": "Расширенные настройки",
   "advancedsettingshelp": "Нажмите, чтобы показать/скрыть расширенные настройки",

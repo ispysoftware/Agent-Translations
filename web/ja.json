@@ -546,6 +546,7 @@
   "addserver": "サーバーの追加",
   "addserverinfo": "サーバーを接続するには、お使いのコンピューターに <a href=\"#\" onclick=\"helpers.goWebsite('download',event)\">Agent DVR Server</a> をインストールしてください。ローカル UI（通常は http://localhost:8090）を開き、サーバーメニューアイコン <i class=\"fa fa-server\"></i> をクリックして <b>リモートアクセス</b> を選択します。クライアント側のコンピューターに Agent DVR をインストールする必要はありません。",
   "adjustments": "調整",
+  "adminonly": "管理者ユーザーのみがこの機能を使用できます",
   "advanced": "高度な設定",
   "advancedsettings": "詳細設定",
   "advancedsettingshelp": "クリックすると詳細設定を表示/非表示にします",

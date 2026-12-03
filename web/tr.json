@@ -546,6 +546,7 @@
   "addserver": "Sunucu ekle",
   "addserverinfo": "Sunucunuzu bağlamak için bilgisayarınıza <a href=\"#\" onclick=\"helpers.goWebsite('download',event)\">Agent DVR Server</a> kurun. Yerel kullanıcı arayüzüne (genellikle http://localhost:8090 adresinden) erişin. Sunucu menü simgesine <i class=\"fa fa-server\"></i> ve <b>Uzaktan Erişim</b> kısmına tıklayın. İstemci bilgisayarlara Agent DVR kurmanıza gerek yoktur.",
   "adjustments": "Ayarlamalar",
+  "adminonly": "Yalnızca yönetici kullanıcılar bu özelliği kullanabilir",
   "advanced": "Gelişmiş",
   "advancedsettings": "Gelişmiş ayarlar",
   "advancedsettingshelp": "Gelişmiş ayarları göstermek/gizlemek için tıklayın",

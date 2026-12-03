@@ -546,6 +546,7 @@
   "addserver": "Lägg till en server",
   "addserverinfo": "För att ansluta din server, installera <a href=\"#\" onclick=\"helpers.goWebsite('download',event)\">Agent DVR Server</a> på din dator. Öppna det lokala gränssnittet (vanligtvis på http://localhost:8090). Klicka på servermenyikonen <i class=\"fa fa-server\"></i> och <b>Fjärråtkomst</b>. Du behöver inte installera Agent DVR på klientdatorer.",
   "adjustments": "Justeringar",
+  "adminonly": "Endast administratörer kan använda den här funktionen",
   "advanced": "Avancerad",
   "advancedsettings": "Avancerade inställningar",
   "advancedsettingshelp": "Klicka för att visa/dölja avancerade inställningar",

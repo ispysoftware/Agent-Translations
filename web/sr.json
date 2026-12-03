@@ -546,6 +546,7 @@
   "addserver": "Dodaj server",
   "addserverinfo": "Da biste povezali server, instalirajte <a href=\"#\" onclick=\"helpers.goWebsite('download',event)\">Agent DVR server</a> na svoj računar. Otvorite lokalni interfejs (obično na http://localhost:8090). Kliknite ikonu menija servera <i class=\"fa fa-server\"></i> i <b>Udaljeni pristup</b>. Agent DVR ne morate instalirati na klijentske računare.",
   "adjustments": "Podešavanja",
+  "adminonly": "Samo administratorski korisnici mogu koristiti ovu funkciju",
   "advanced": "Napredno",
   "advancedsettings": "Napredne postavke",
   "advancedsettingshelp": "Kliknite da prikažete/sakrijete napredne postavke",

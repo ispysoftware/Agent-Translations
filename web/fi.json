@@ -546,6 +546,7 @@
   "addserver": "Lisää palvelin",
   "addserverinfo": "Yhdistääksesi palvelimesi, asenna <a href=\"#\" onclick=\"helpers.goWebsite('download',event)\">Agent DVR Server</a> tietokoneellesi. Avaa paikallinen käyttöliittymä (yleensä osoitteessa http://localhost:8090). Napsauta palvelimen kuvaketta <i class=\"fa fa-server\"></i> ja <b>Remote Access</b>. Sinun ei tarvitse asentaa Agent DVR:ää asiakas tietokoneille.",
   "adjustments": "Säädöt",
+  "adminonly": "Vain järjestelmänvalvojat voivat käyttää tätä ominaisuutta",
   "advanced": "Lisäasetukset",
   "advancedsettings": "Lisäasetukset",
   "advancedsettingshelp": "Klikkaa näyttääksesi/piilottaaksesi lisäasetukset",

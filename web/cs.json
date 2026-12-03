@@ -546,6 +546,7 @@
   "addserver": "Přidat server",
   "addserverinfo": "Pro připojení serveru nainstalujte si <a href=\"#\" onclick=\"helpers.goWebsite('download',event)\">Agent DVR Server</a> do svého počítače. Přistupujte k místnímu uživatelskému rozhraní (obvykle na http://localhost:8090). Klikněte na ikonu nabídky serveru <i class=\"fa fa-server\"></i> a <b>Remote Access</b>. Na klientské počítače nemusíte Agent DVR instalovat.",
   "adjustments": "Úpravy",
+  "adminonly": "Tuto funkci mohou používat pouze správci",
   "advanced": "Pokročilé",
   "advancedsettings": "Pokročilá nastavení",
   "advancedsettingshelp": "Kliknutím zobrazíte/skryjete pokročilá nastavení",

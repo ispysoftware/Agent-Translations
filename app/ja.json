@@ -2085,6 +2085,7 @@
     "noimage": "画像がありません",
     "nolicense": "無料（個人利用、ローカルのみ）",
     "nopathsallowed": "パスは許可されていません",
+    "nopermission": "これを実行する権限がありません",
     "notfound": "見つかりませんでした",
     "nothingtodisplay": "表示する内容はありません",
     "notsubscribed": "購読していません",
