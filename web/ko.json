@@ -1289,6 +1289,7 @@
   "navigation": "탐색",
   "needmediapermission": "로컬 미디어 권한 허용",
   "needownserver": "사용자가 제어하는 서버에 대해서만 권한을 추가할 수 있습니다",
+  "needslicense": "구독 또는 라이선스가 필요합니다",
   "networkcamera": "네트워크 카메라",
   "networkscancomplete": "네트워크 스캔 완료",
   "newaccount": "새 계정",

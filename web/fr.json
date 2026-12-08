@@ -1289,6 +1289,7 @@
   "navigation": "Navigation",
   "needmediapermission": "Autoriser l'autorisation des médias locaux",
   "needownserver": "Vous ne pouvez ajouter des autorisations que pour les serveurs que vous contrôlez",
+  "needslicense": "Nécessite un abonnement ou une licence",
   "networkcamera": "Caméra réseau",
   "networkscancomplete": "Analyse réseau terminée",
   "newaccount": "Nouveau compte",

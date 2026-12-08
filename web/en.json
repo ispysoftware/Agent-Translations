@@ -1289,6 +1289,7 @@
   "navigation": "Navigation",
   "needmediapermission": "Allow local media permission",
   "needownserver": "You can only add permissions for servers you control",
+  "needslicense": "Needs a subscription or license",
   "networkcamera": "Network Camera",
   "networkscancomplete": "Network Scan Complete",
   "newaccount": "New Account",

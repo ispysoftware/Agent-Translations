@@ -1289,6 +1289,7 @@
   "navigation": "Navigation",
   "needmediapermission": "Zugriff auf lokale Medien erlauben",
   "needownserver": "Sie können nur Berechtigungen für Server hinzufügen, die Sie kontrollieren",
+  "needslicense": "Benötigt ein Abonnement oder eine Lizenz",
   "networkcamera": "Netzwerkkamera",
   "networkscancomplete": "Netzwerkscan abgeschlossen",
   "newaccount": "Neues Konto",

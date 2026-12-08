@@ -1289,6 +1289,7 @@
   "navigation": "ナビゲーション",
   "needmediapermission": "ローカルメディアの許可を付与してください",
   "needownserver": "管理しているサーバーに対してのみ権限を追加できます",
+  "needslicense": "サブスクリプションまたはライセンスが必要です",
   "networkcamera": "ネットワークカメラ",
   "networkscancomplete": "ネットワークスキャン完了",
   "newaccount": "新しいアカウント",

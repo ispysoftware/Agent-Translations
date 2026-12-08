@@ -1289,6 +1289,7 @@
   "navigation": "Navigointi",
   "needmediapermission": "Salli paikallinen median käyttöoikeus",
   "needownserver": "Voit lisätä käyttöoikeuksia vain palvelimille, joista itse vastaat",
+  "needslicense": "Tarvitsee tilauksen tai lisenssin",
   "networkcamera": "Verkkokamera",
   "networkscancomplete": "Verkko-skannaus valmis",
   "newaccount": "Uusi tili",
