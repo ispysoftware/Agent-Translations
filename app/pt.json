@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "Verifique as configurações do detector",
     "remote": "Remoto",
     "remotelicense": "Assinatura de acesso remoto",
+    "resizeinfo": "O vídeo ao vivo é redimensionado de [FROM] para [TO] - consulte [RESIZE] em [ADJUSTMENTS]",
     "retain": "Retenção",
     "rtmp streaming: off": "Streaming RTMP: DESLIGADO",
     "rtmp streaming: on": "Streaming RTMP: LIGADO",

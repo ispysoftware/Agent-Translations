@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "检查检测器设置",
     "remote": "远程",
     "remotelicense": "远程访问订阅",
+    "resizeinfo": "实时视频从 [FROM] 调整大小至 [TO] - 参见[ADJUSTMENTS] 中的 [RESIZE]",
     "retain": "保留",
     "rtmp streaming: off": "RTMP 流媒体：关闭",
     "rtmp streaming: on": "RTMP 流媒体：开启",

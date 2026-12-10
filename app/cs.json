@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "Zkontrolujte nastavení detektoru",
     "remote": "Vzdálený",
     "remotelicense": "Předplatné vzdáleného přístupu",
+    "resizeinfo": "Velikost živého videa se mění z [FROM] na [TO] - viz [RESIZE] v [ADJUSTMENTS]",
     "retain": "Ponechat",
     "rtmp streaming: off": "RTMP Streaming: VYP",
     "rtmp streaming: on": "RTMP streamování: ZAPNUTO",

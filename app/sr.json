@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "Provjerite postavke detektora",
     "remote": "Udaljeno",
     "remotelicense": "Pretplata za udaljeni pristup",
+    "resizeinfo": "Video uživo se prilagođava veličini sa [FROM] na [TO] - pogledajte [RESIZE] u [ADJUSTMENTS]",
     "retain": "Zadrži",
     "rtmp streaming: off": "RTMP striming: ISKLJUČEN",
     "rtmp streaming: on": "RTMP striming: UKLJUČEN",

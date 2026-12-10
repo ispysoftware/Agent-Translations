@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "Dedektör ayarlarını kontrol edin",
     "remote": "Uzaktan",
     "remotelicense": "Uzaktan Erişim Aboneliği",
+    "resizeinfo": "Canlı video [FROM] boyutundan [TO] boyutuna yeniden boyutlandırılıyor - bkz. [ADJUSTMENTS] içinde [RESIZE]",
     "retain": "Sakla",
     "rtmp streaming: off": "RTMP Akışı: KAPALI",
     "rtmp streaming: on": "RTMP Akışı: AÇIK",

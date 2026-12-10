@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "Kontrollera detektorginställningar",
     "remote": "Fjärråtkomst",
     "remotelicense": "Prenumeration för fjärråtkomst",
+    "resizeinfo": "Livevideo ändras från storlek [FROM] till [TO] - se [RESIZE] i [ADJUSTMENTS]",
     "retain": "Behåll",
     "rtmp streaming: off": "RTMP-strömning: AV",
     "rtmp streaming: on": "RTMP-strömning: PÅ",

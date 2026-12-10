@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "감지기 설정 확인",
     "remote": "원격",
     "remotelicense": "원격 액세스 구독",
+    "resizeinfo": "라이브 비디오가 [FROM]에서 [TO]로 크기 조정됩니다 - [ADJUSTMENTS]의 [RESIZE]을(를) 참조하세요",
     "retain": "유지",
     "rtmp streaming: off": "RTMP 스트리밍: 끔",
     "rtmp streaming: on": "RTMP 스트리밍: 켬",

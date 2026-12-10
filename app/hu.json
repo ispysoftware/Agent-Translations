@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "Ellenőrizze az érzékelő beállításait",
     "remote": "Távvezérlés",
     "remotelicense": "Távoli hozzáférés előfizetés",
+    "resizeinfo": "Élő videó átméretezése: [FROM]-ról [TO]-re - lásd [RESIZE] a következőben: [ADJUSTMENTS]",
     "retain": "Megőrzés",
     "rtmp streaming: off": "RTMP streaming: KI",
     "rtmp streaming: on": "RTMP streaming: BE",

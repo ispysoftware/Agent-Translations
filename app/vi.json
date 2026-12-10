@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "Kiểm tra cài đặt bộ dò",
     "remote": "Từ xa",
     "remotelicense": "Gói đăng ký Truy cập từ xa",
+    "resizeinfo": "Video trực tiếp được thay đổi kích thước từ [FROM] đến [TO] - xem [RESIZE] trong [ADJUSTMENTS]",
     "retain": "Lưu trữ",
     "rtmp streaming: off": "Truyền phát RTMP: TẮT",
     "rtmp streaming: on": "Truyền phát RTMP: BẬT",

@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "Перевірте налаштування детектора",
     "remote": "Віддалений",
     "remotelicense": "Підписка на віддалений доступ",
+    "resizeinfo": "Розмір відео наживо змінюється з [FROM] на [TO] - див. [RESIZE] у [ADJUSTMENTS]",
     "retain": "Зберігати",
     "rtmp streaming: off": "RTMP стрімінг: ВИМК",
     "rtmp streaming: on": "RTMP стрімінг: УВІМ",

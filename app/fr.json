@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "Vérifiez les paramètres du détecteur",
     "remote": "À distance",
     "remotelicense": "Abonnement à l'accès à distance",
+    "resizeinfo": "La vidéo en direct est redimensionnée de [FROM] à [TO] - voir [RESIZE] dans [ADJUSTMENTS]",
     "retain": "Conserver",
     "rtmp streaming: off": "Streaming RTMP : DÉSACTIVÉ",
     "rtmp streaming: on": "Streaming RTMP : ACTIVÉ",

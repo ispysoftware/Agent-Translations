@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "請檢查偵測器設定",
     "remote": "遠端",
     "remotelicense": "遠端存取訂閱",
+    "resizeinfo": "即時影像已從 [FROM] 調整為 [TO] - 請參閱[ADJUSTMENTS] 中的[RESIZE]",
     "retain": "保留",
     "rtmp streaming: off": "RTMP 串流：關閉",
     "rtmp streaming: on": "RTMP 串流：開啟",

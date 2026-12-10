@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "Tarkista ilmaisimen asetukset",
     "remote": "Etäkäyttö",
     "remotelicense": "Etäyhteyksen tilaus",
+    "resizeinfo": "Live-videon koko muutetaan koosta [FROM] kokoon [TO] - katso [RESIZE] kohdassa [ADJUSTMENTS]",
     "retain": "Säilytä",
     "rtmp streaming: off": "RTMP-lähetys: POIS",
     "rtmp streaming: on": "RTMP-lähetys: PÄÄLLÄ",

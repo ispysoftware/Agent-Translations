@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "Controleer de detectorinstellingen",
     "remote": "Remote",
     "remotelicense": "Abonnement voor externe toegang",
+    "resizeinfo": "Live video wordt verkleind van [FROM] naar [TO] - zie [RESIZE] in [ADJUSTMENTS]",
     "retain": "Bewaren",
     "rtmp streaming: off": "RTMP Streaming: UIT",
     "rtmp streaming: on": "RTMP Streaming: AAN",

@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "Sprawdź ustawienia detektora",
     "remote": "Zdalny",
     "remotelicense": "Subskrypcja dostępu zdalnego",
+    "resizeinfo": "Wideo na żywo jest przeskalowywane z [FROM] do [TO] - zobacz [RESIZE] w [ADJUSTMENTS]",
     "retain": "Przechowuj",
     "rtmp streaming: off": "Strumieniowanie RTMP: WYŁ.",
     "rtmp streaming: on": "Strumieniowanie RTMP: WŁ.",

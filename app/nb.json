@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "Sjekk detektorsinnstillinger",
     "remote": "Fjerntilgang",
     "remotelicense": "Abonnement for fjerntilgang",
+    "resizeinfo": "Direktevideo endres i størrelse fra [FROM] til [TO] - se [RESIZE] i [ADJUSTMENTS]",
     "retain": "Behold",
     "rtmp streaming: off": "RTMP-strømming: AV",
     "rtmp streaming: on": "RTMP-strømming: PÅ",

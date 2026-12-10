@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "検出器の設定を確認してください",
     "remote": "リモート",
     "remotelicense": "リモートアクセスサブスクリプション",
+    "resizeinfo": "ライブ映像は[FROM]から[TO]にリサイズされます - [ADJUSTMENTS]の[RESIZE]を参照してください",
     "retain": "保持",
     "rtmp streaming: off": "RTMP ストリーミング：オフ",
     "rtmp streaming: on": "RTMP ストリーミング：オン",

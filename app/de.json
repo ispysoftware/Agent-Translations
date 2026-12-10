@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "Detektoreinstellungen prüfen",
     "remote": "Remote",
     "remotelicense": "Remote-Zugriff-Abonnement",
+    "resizeinfo": "Live-Video wird von [FROM] auf [TO] skaliert - siehe [RESIZE] in [ADJUSTMENTS]",
     "retain": "Aufbewahren",
     "rtmp streaming: off": "RTMP-Streaming: AUS",
     "rtmp streaming: on": "RTMP-Streaming: EIN",

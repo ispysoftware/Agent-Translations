@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "Kontroller detektorens indstillinger",
     "remote": "Fjernadgang",
     "remotelicense": "Abonnement på fjernadgang",
+    "resizeinfo": "Live video ændres i størrelse fra [FROM] til [TO] - se [RESIZE] i [ADJUSTMENTS]",
     "retain": "Behold",
     "rtmp streaming: off": "RTMP-streaming: FRA",
     "rtmp streaming: on": "RTMP-streaming: TIL",

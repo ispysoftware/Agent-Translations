@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "Controllare le impostazioni del rilevatore",
     "remote": "Remoto",
     "remotelicense": "Abbonamento all'accesso remoto",
+    "resizeinfo": "Il video live viene ridimensionato da [FROM] a [TO] - vedi [RESIZE] in [ADJUSTMENTS]",
     "retain": "Conserva",
     "rtmp streaming: off": "Streaming RTMP: OFF",
     "rtmp streaming: on": "Streaming RTMP: ON",

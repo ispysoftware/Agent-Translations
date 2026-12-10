@@ -2152,6 +2152,7 @@
     "recordwarningdetect": "تحقق من إعدادات الكاشف",
     "remote": "عن بُعد",
     "remotelicense": "اشتراك الوصول عن بُعد",
+    "resizeinfo": "فيديو مباشر يتم تغيير حجمه من [FROM] إلى [TO] - انظر [RESIZE] في [ADJUSTMENTS]",
     "retain": "الاحتفاظ",
     "rtmp streaming: off": "بث RTMP: إيقاف التشغيل",
     "rtmp streaming: on": "بث RTMP: تشغيل",
