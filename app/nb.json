@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "Varsler vil bli generert for hastigheter utenfor dette området",
     "json.speedunit": "Hastighetsenhet",
     "json.sslcert": "SSL-sertifikat",
-    "json.sslcert.help": "Sti til sertifikatfilen, f.eks.: cert.p12",
+    "json.sslcert.help": "Sti til sertifikatfilen: en .p12/.pfx, eller en .pem som for eksempel certbots fullchain.pem med privkey.pem i samme mappe. Et fornyet sertifikat blir automatisk oppdaget innen ett minutt.",
     "json.sslonly": "Kun SSL",
     "json.sslonly.help": "Aksepter kun SSL-forespørsler (Test at SSL fungerer først!)",
     "json.sslpassword": "SSL-passord",

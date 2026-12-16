@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "将为此范围之外的速度生成警报",
     "json.speedunit": "速度单位",
     "json.sslcert": "SSL 证书",
-    "json.sslcert.help": "证书文件路径，例如：cert.p12",
+    "json.sslcert.help": "证书文件的路径：.p12/.pfx 或 .pem 文件（如 certbot 的 fullchain.pem，privkey.pem 需放在同一文件夹中）。更新的证书会在一分钟内自动识别。",
     "json.sslonly": "仅限 SSL",
     "json.sslonly.help": "仅接受 SSL 请求（请先测试 SSL 是否正常工作！）",
     "json.sslpassword": "SSL 密码",

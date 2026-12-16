@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "Meldingen worden gegenereerd voor snelheden buiten dit bereik",
     "json.speedunit": "Snelheidseenheid",
     "json.sslcert": "SSL-certificaat",
-    "json.sslcert.help": "Pad naar het certificaatbestand bijv: cert.p12",
+    "json.sslcert.help": "Pad naar het certificaatbestand: een .p12/.pfx, of een .pem zoals fullchain.pem van certbot met privkey.pem in dezelfde map. Een vernieuwd certificaat wordt automatisch binnen een minuut in gebruik genomen.",
     "json.sslonly": "Alleen SSL",
     "json.sslonly.help": "Accepteer alleen SSL-verzoeken (Test eerst of SSL werkt!)",
     "json.sslpassword": "SSL-wachtwoord",

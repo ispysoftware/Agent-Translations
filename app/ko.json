@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "이 범위 밖의 속도에 대해 경고가 생성됩니다.",
     "json.speedunit": "속도 단위",
     "json.sslcert": "SSL 인증서",
-    "json.sslcert.help": "인증서 파일 경로 예: cert.p12",
+    "json.sslcert.help": "인증서 파일의 경로: .p12/.pfx 또는 certbot의 fullchain.pem과 같은 .pem 파일로, privkey.pem이 같은 폴더에 있어야 합니다. 갱신된 인증서는 1분 이내에 자동으로 적용됩니다.",
     "json.sslonly": "SSL 전용",
     "json.sslonly.help": "SSL 요청만 허용합니다 (먼저 SSL 작동 여부를 테스트하세요!)",
     "json.sslpassword": "SSL 비밀번호",

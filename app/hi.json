@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "इस रेंज से बाहर की गति के लिए अलर्ट जेनरेट किए जाएंगे",
     "json.speedunit": "गति इकाई",
     "json.sslcert": "SSL प्रमाणपत्र",
-    "json.sslcert.help": "प्रमाणपत्र फ़ाइल का पथ, जैसे: cert.p12",
+    "json.sslcert.help": "प्रमाणपत्र फ़ाइल का पाथ: एक .p12/.pfx, या एक .pem जैसे certbot का fullchain.pem जिसके साथ privkey.pem एक ही फ़ोल्डर में हो। एक नवीनीकृत प्रमाणपत्र एक मिनट के अंदर अपने आप उपयोग में ले लिया जाता है।",
     "json.sslonly": "केवल SSL",
     "json.sslonly.help": "केवल SSL अनुरोध स्वीकार करें (पहले टेस्ट करें कि SSL काम कर रहा है!)",
     "json.sslpassword": "SSL पासवर्ड",

@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "A riasztások ebben a tartományon kívüli sebességek esetén generálódnak",
     "json.speedunit": "Sebesség mértékegysége",
     "json.sslcert": "SSL tanúsítvány",
-    "json.sslcert.help": "A tanúsítvány fájl elérési útja, pl.: cert.p12",
+    "json.sslcert.help": "Az útvonal a tanúsítványfájlhoz: egy .p12/.pfx, vagy egy .pem (például a certbot fullchain.pem fájlja a privkey.pem fájllal azonos mappában). A megújított tanúsítványt a rendszer egy percen belül automatikusan használatba veszi.",
     "json.sslonly": "Csak SSL",
     "json.sslonly.help": "Csak SSL kérések elfogadása (Előbb tesztelje az SSL működését!)",
     "json.sslpassword": "SSL jelszó",

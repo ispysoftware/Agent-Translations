@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "Larm kommer att genereras för hastigheter utanför detta intervall",
     "json.speedunit": "Hastighetsenhet",
     "json.sslcert": "SSL-certifikat",
-    "json.sslcert.help": "Sökväg till certifikatfilen t.ex: cert.p12",
+    "json.sslcert.help": "Sökväg till certifikatfilen: en .p12/.pfx eller en .pem, till exempel certbots fullchain.pem med privkey.pem i samma mapp. Ett förnyat certifikat börjar användas automatiskt inom en minut.",
     "json.sslonly": "Endast SSL",
     "json.sslonly.help": "Acceptera endast SSL-förfrågningar (testa att SSL fungerar först!)",
     "json.sslpassword": "SSL-lösenord",

@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "Hälytyksiä luodaan nopeuksille, jotka ovat tämän alueen ulkopuolella",
     "json.speedunit": "Nopeusyksikkö",
     "json.sslcert": "SSL-sertifikaatti",
-    "json.sslcert.help": "Polku sertifikaattitiedostoon, esim: cert.p12",
+    "json.sslcert.help": "Polun sertifikaattitiedostoon: .p12/.pfx tai .pem-tiedosto, kuten certbotin fullchain.pem ja privkey.pem samassa kansiossa. Uusittu sertifikaatti otetaan käyttöön automaattisesti minuutin sisällä.",
     "json.sslonly": "Vain SSL",
     "json.sslonly.help": "Hyväksy vain SSL-pyynnöt (testaa ensin, että SSL toimii!)",
     "json.sslpassword": "SSL-salasana",

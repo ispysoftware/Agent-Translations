@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "Des alertes seront générées pour les vitesses en dehors de cette plage",
     "json.speedunit": "Unité de mesure de la vitesse",
     "json.sslcert": "Certificat SSL",
-    "json.sslcert.help": "Chemin vers le fichier de certificat ex : cert.p12",
+    "json.sslcert.help": "Chemin du fichier de certificat : un fichier .p12/.pfx, ou un .pem tel que fullchain.pem de certbot avec privkey.pem dans le même dossier. Un certificat renouvelé est détecté automatiquement en moins d'une minute.",
     "json.sslonly": "SSL uniquement",
     "json.sslonly.help": "Accepter uniquement les requêtes SSL (testez d'abord que le SSL fonctionne !)",
     "json.sslpassword": "Mot de passe SSL",

@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "將針對此範圍外的速度產生警報",
     "json.speedunit": "速度單位",
     "json.sslcert": "SSL 憑證",
-    "json.sslcert.help": "憑證檔案路徑，例如：cert.p12",
+    "json.sslcert.help": "憑證檔案的路徑：.p12/.pfx 或 .pem 檔案，例如 certbot 的 fullchain.pem，同一資料夾內需有 privkey.pem。更新的憑證會在一分鐘內自動偵測。",
     "json.sslonly": "僅限 SSL",
     "json.sslonly.help": "僅接受 SSL 請求（請先測試 SSL 是否正常運作！）",
     "json.sslpassword": "SSL 密碼",

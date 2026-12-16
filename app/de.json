@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "Alarme werden für Geschwindigkeiten außerhalb dieses Bereichs generiert",
     "json.speedunit": "Geschwindigkeitseinheit",
     "json.sslcert": "SSL-Zertifikat",
-    "json.sslcert.help": "Pfad zur Zertifikatsdatei, z. B.: cert.p12",
+    "json.sslcert.help": "Pfad zur Zertifikatsdatei: eine .p12/.pfx oder eine .pem-Datei wie die fullchain.pem von certbot mit privkey.pem im gleichen Ordner. Ein erneuertes Zertifikat wird automatisch innerhalb einer Minute erkannt.",
     "json.sslonly": "Nur SSL",
     "json.sslonly.help": "Nur SSL-Anfragen akzeptieren (Testen Sie zuerst, ob SSL funktioniert!)",
     "json.sslpassword": "SSL-Passwort",

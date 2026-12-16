@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "この範囲外の速度でアラートが生成されます",
     "json.speedunit": "速度単位",
     "json.sslcert": "SSL証明書",
-    "json.sslcert.help": "証明書のパス（例：cert.p12）",
+    "json.sslcert.help": "証明書ファイルへのパス: .p12/.pfx、または同じフォルダ内に privkey.pem がある certbot の fullchain.pem のような .pem。更新された証明書は 1 分以内に自動的に検出されます。",
     "json.sslonly": "SSLのみ",
     "json.sslonly.help": "SSLリクエストのみを受け付ける（最初にSSLの動作を確認してください！）",
     "json.sslpassword": "SSLパスワード",

@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "هشدارها برای سرعت‌های خارج از این محدوده ایجاد خواهند شد",
     "json.speedunit": "واحد اندازه‌گیری سرعت",
     "json.sslcert": "گواهینامه SSL",
-    "json.sslcert.help": "مسیر فایل گواهینامه، به عنوان مثال: cert.p12",
+    "json.sslcert.help": "مسیر فایل گواهی: یک فایل .p12/.pfx، یا یک فایل .pem مثل fullchain.pem certbot همراه با privkey.pem در همان پوشه. یک گواهی تجدید شده به طور خودکار در عرض یک دقیقه به کار گرفته می‌شود.",
     "json.sslonly": "فقط SSL",
     "json.sslonly.help": "پذیرش فقط درخواست‌های SSL (ابتدا کارکرد SSL را تست کنید!)",
     "json.sslpassword": "رمز عبور SSL",

@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "Peringatan akan dibuat untuk kecepatan di luar rentang ini",
     "json.speedunit": "Satuan Kecepatan",
     "json.sslcert": "Sertifikat SSL",
-    "json.sslcert.help": "Path ke file sertifikat misal: cert.p12",
+    "json.sslcert.help": "Jalur ke berkas sertifikat: berkas .p12/.pfx, atau .pem seperti fullchain.pem dari certbot dengan privkey.pem di folder yang sama. Sertifikat yang diperbarui akan digunakan secara otomatis dalam waktu satu menit.",
     "json.sslonly": "Hanya SSL",
     "json.sslonly.help": "Hanya menerima permintaan SSL (Uji apakah SSL berfungsi terlebih dahulu!)",
     "json.sslpassword": "Kata Sandi SSL",

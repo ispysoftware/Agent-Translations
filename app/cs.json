@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "Upozornění budou generována pro rychlosti mimo tento rozsah",
     "json.speedunit": "Jednotka rychlosti",
     "json.sslcert": "SSL certifikát",
-    "json.sslcert.help": "Cesta k souboru certifikátu, např.: cert.p12",
+    "json.sslcert.help": "Cesta k souboru certifikátu: soubor .p12/.pfx nebo soubor .pem, jako je fullchain.pem z certbotu spolu s privkey.pem ve stejné složce. Obnovený certifikát se automaticky načte během minuty.",
     "json.sslonly": "Pouze SSL",
     "json.sslonly.help": "Přijímat pouze požadavky SSL (Nejdříve otestujte, zda SSL funguje!)",
     "json.sslpassword": "Heslo SSL",

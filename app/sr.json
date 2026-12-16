@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "Upozorenja će se generisati za brzine izvan ovog opsega",
     "json.speedunit": "Mjerenje brzine",
     "json.sslcert": "SSL certifikat",
-    "json.sslcert.help": "Putanja do datoteke certifikata, npr.: cert.p12",
+    "json.sslcert.help": "Putanja do datoteke sertifikata: .p12/.pfx ili .pem datoteka kao što je certbot-ov fullchain.pem sa privkey.pem u istoj fascikli. Obnovljeni sertifikat automatski počinje da se koristi u roku od jednog minuta.",
     "json.sslonly": "Samo SSL",
     "json.sslonly.help": "Prihvataj samo SSL zahtjeve (prvo provjerite da li SSL radi!)",
     "json.sslpassword": "SSL lozinka",

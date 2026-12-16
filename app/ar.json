@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "سيتم إنشاء تنبيهات للسرعات الخارجة عن هذا النطاق",
     "json.speedunit": "وحدة قياس السرعة",
     "json.sslcert": "شهادة SSL",
-    "json.sslcert.help": "المسار إلى ملف الشهادة، مثل: cert.p12",
+    "json.sslcert.help": "المسار إلى ملف الشهادة: ملف .p12/.pfx أو ملف .pem مثل fullchain.pem من certbot مع privkey.pem في نفس المجلد. يتم استخدام الشهادة المجددة تلقائياً خلال دقيقة واحدة.",
     "json.sslonly": "SSL فقط",
     "json.sslonly.help": "قبول طلبات SSL فقط (اختبر عمل SSL أولاً!)",
     "json.sslpassword": "كلمة مرور SSL",

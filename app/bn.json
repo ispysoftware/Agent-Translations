@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "এই সীমার বাইরের গতির জন্য অ্যালার্ট তৈরি করা হবে",
     "json.speedunit": "গতির একক",
     "json.sslcert": "SSL সার্টিফিকেট",
-    "json.sslcert.help": "সার্টিফিকেট ফাইলের পাথ, যেমন: cert.p12",
+    "json.sslcert.help": "সার্টিফিকেট ফাইলের পাথ: একটি .p12/.pfx, অথবা একটি .pem যেমন certbot এর fullchain.pem এবং একই ফোল্ডারে privkey.pem। নবায়ন করা সার্টিফিকেট এক মিনিটের মধ্যে স্বয়ংক্রিয়ভাবে ব্যবহার করা হয়।",
     "json.sslonly": "শুধুমাত্র SSL",
     "json.sslonly.help": "শুধুমাত্র SSL রিকোয়েস্ট গ্রহণ করুন (প্রথমে পরীক্ষা করুন SSL কাজ করছে কি না!)",
     "json.sslpassword": "SSL পাসওয়ার্ড",

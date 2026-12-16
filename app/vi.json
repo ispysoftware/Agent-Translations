@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "Cảnh báo sẽ được tạo cho các tốc độ nằm ngoài phạm vi này",
     "json.speedunit": "Đơn vị đo tốc độ",
     "json.sslcert": "Chứng chỉ SSL",
-    "json.sslcert.help": "Đường dẫn đến tệp chứng chỉ, ví dụ: cert.p12",
+    "json.sslcert.help": "Đường dẫn tới tệp chứng chỉ: một tệp .p12/.pfx hoặc .pem chẳng hạn như fullchain.pem của certbot cùng với privkey.pem trong cùng thư mục. Chứng chỉ được cập nhật sẽ được nhận diện tự động trong vòng một phút.",
     "json.sslonly": "Chỉ SSL",
     "json.sslonly.help": "Chỉ chấp nhận các yêu cầu SSL (Hãy kiểm tra SSL đang hoạt động trước!)",
     "json.sslpassword": "Mật khẩu SSL",

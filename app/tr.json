@@ -1716,7 +1716,7 @@
     "json.speedlimits.help": "Bu aralığın dışındaki hızlar için uyarılar oluşturulacaktır",
     "json.speedunit": "Hız Birimi",
     "json.sslcert": "SSL Sertifikası",
-    "json.sslcert.help": "Sertifika dosyasının yolu örn: cert.p12",
+    "json.sslcert.help": "Sertifika dosyasının yolu: bir .p12/.pfx veya certbot'un fullchain.pem dosyası gibi bir .pem dosyası (aynı klasörde privkey.pem ile birlikte). Yenilenen bir sertifika bir dakika içinde otomatik olarak kullanılmaya başlanır.",
     "json.sslonly": "Yalnızca SSL",
     "json.sslonly.help": "Yalnızca SSL isteklerini kabul et (Önce SSL'in çalıştığını test edin!)",
     "json.sslpassword": "SSL Şifresi",
