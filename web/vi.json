@@ -853,6 +853,8 @@
     "setup": "Thiết lập",
     "since": "Kể từ",
     "skipped": "Các hàng không thể đọc được: {0}",
+    "slow": "Phân tích đang chạy chậm trên {0}. Người và phương tiện đang di chuyển có thể bị bỏ sót hoặc được đếm nhiều hơn một lần. Bật Sử dụng GPU trong cài đặt Phân tích, giảm tải trên máy tính này, hoặc kiểm tra tốc độ khung hình của camera",
+    "slowrate": "{0} mỗi giây, đặt là {1}",
     "speed": "Tốc độ",
     "speedmeasure": "Phép đo tốc độ",
     "speedmeasures": "Các phép đo tốc độ",

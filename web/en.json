@@ -853,6 +853,8 @@
     "setup": "Set up",
     "since": "Since",
     "skipped": "Rows that could not be read: {0}",
+    "slow": "Analytics is running slowly on {0}. People and vehicles on the move may be missed or counted more than once. Switch on Use GPU in the Analytics settings, reduce the load on this computer, or check the camera's frame rate",
+    "slowrate": "{0} a second, set to {1}",
     "speed": "Speed",
     "speedmeasure": "Speed measurement",
     "speedmeasures": "Speed measurements",

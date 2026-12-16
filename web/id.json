@@ -853,6 +853,8 @@
     "setup": "Atur",
     "since": "Sejak",
     "skipped": "Baris yang tidak dapat dibaca: {0}",
+    "slow": "Analitik berjalan lambat pada {0}. Orang dan kendaraan yang bergerak mungkin terlewatkan atau dihitung lebih dari sekali. Aktifkan Gunakan GPU dalam pengaturan Analitik, kurangi beban pada komputer ini, atau periksa frame rate kamera",
+    "slowrate": "{0} per detik, diatur ke {1}",
     "speed": "Kecepatan",
     "speedmeasure": "Pengukuran kecepatan",
     "speedmeasures": "Pengukuran kecepatan",

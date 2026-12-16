@@ -853,6 +853,8 @@
     "setup": "Configurar",
     "since": "Desde",
     "skipped": "Linhas que não puderam ser lidas: {0}",
+    "slow": "Análise está sendo executada lentamente em {0}. Pessoas e veículos em movimento podem não ser detectados ou contados mais de uma vez. Ative Usar GPU nas configurações de Análise, reduza a carga neste computador ou verifique a taxa de quadros da câmera.",
+    "slowrate": "{0} por segundo, definido para {1}",
     "speed": "Velocidade",
     "speedmeasure": "Medição de velocidade",
     "speedmeasures": "Medições de velocidade",

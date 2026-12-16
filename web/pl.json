@@ -853,6 +853,8 @@
     "setup": "Konfiguracja",
     "since": "Od",
     "skipped": "Wiersze, których nie można było odczytać: {0}",
+    "slow": "Analityka działa powoli na {0}. Ludzie i pojazdy w ruchu mogą być pominięci lub policzeni więcej niż jeden raz. Włącz Użyj GPU w ustawieniach Analityki, zmniejsz obciążenie tego komputera lub sprawdź częstotliwość odświeżania kamery.",
+    "slowrate": "{0} na sekundę, ustawiono {1}",
     "speed": "Prędkość",
     "speedmeasure": "Pomiar prędkości",
     "speedmeasures": "Pomiary prędkości",

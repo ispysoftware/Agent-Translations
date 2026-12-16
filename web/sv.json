@@ -853,6 +853,8 @@
     "setup": "Konfigurera",
     "since": "Sedan",
     "skipped": "Rader som inte kunde läsas: {0}",
+    "slow": "Analys körs långsamt på {0}. Personer och fordon i rörelse kan missas eller räknas mer än en gång. Slå på Använd GPU i inställningarna för Analys, minska belastningen på denna dator eller kontrollera kamerans bildhastighet",
+    "slowrate": "{0} per sekund, inställt på {1}",
     "speed": "Hastighet",
     "speedmeasure": "Hastighetsmätning",
     "speedmeasures": "Hastighetsmätningar",

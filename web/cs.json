@@ -853,6 +853,8 @@
     "setup": "Nastavit",
     "since": "Od",
     "skipped": "Řádky, které se nepodařilo přečíst: {0}",
+    "slow": "Analýza pracuje pomalu na {0}. Lidé a vozidla v pohybu mohou být přehlédnuti nebo počítáni více než jednou. Zapněte Použít GPU v nastavení Analýzy, snižte zatížení tohoto počítače nebo zkontrolujte snímkovou frekvenci kamery.",
+    "slowrate": "{0} za sekundu, nastaveno na {1}",
     "speed": "Rychlost",
     "speedmeasure": "Měření rychlosti",
     "speedmeasures": "Měření rychlosti",

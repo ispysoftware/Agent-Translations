@@ -853,6 +853,8 @@
     "setup": "Määritä",
     "since": "Alkaen",
     "skipped": "Rivit, joita ei voitu lukea: {0}",
+    "slow": "Analytiikka toimii hitaasti kohteella {0}. Liikkuvat ihmiset ja ajoneuvot saattavat jäädä huomaamatta tai tulla lasketuiksi useammin kuin kerran. Ota käyttöön Käytä GPU:ta -asetus Analytiikka-asetuksissa, vähennä tämän tietokoneen kuormitusta tai tarkista kameran ruudunpäivitysnopeus.",
+    "slowrate": "{0} sekunnissa, asetettu arvoon {1}",
     "speed": "Nopeus",
     "speedmeasure": "Nopeuden mittaus",
     "speedmeasures": "Nopeuden mittaukset",

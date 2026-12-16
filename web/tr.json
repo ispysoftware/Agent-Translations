@@ -853,6 +853,8 @@
     "setup": "Kur",
     "since": "Başlangıç",
     "skipped": "Okunamayan satırlar: {0}",
+    "slow": "Analitik {0} üzerinde yavaş çalışıyor. Hareket halindeki insanlar ve araçlar kaçırılabilir veya birden fazla kez sayılabilir. Analitik ayarlarında GPU kullan seçeneğini etkinleştirin, bu bilgisayardaki yükü azaltın veya kameranın kare hızını kontrol edin.",
+    "slowrate": "saniyede {0}, {1} olarak ayarlı",
     "speed": "Hız",
     "speedmeasure": "Hız ölçümü",
     "speedmeasures": "Hız ölçümleri",

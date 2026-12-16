@@ -853,6 +853,8 @@
     "setup": "Einrichten",
     "since": "Seit",
     "skipped": "Zeilen, die nicht gelesen werden konnten: {0}",
+    "slow": "Die Analytik läuft auf {0} langsam. Personen und Fahrzeuge in Bewegung können übersehen oder mehrfach gezählt werden. Aktivieren Sie GPU verwenden in den Analytik-Einstellungen, reduzieren Sie die Auslastung dieses Computers, oder prüfen Sie die Bildrate der Kamera.",
+    "slowrate": "{0} pro Sekunde, eingestellt auf {1}",
     "speed": "Geschwindigkeit",
     "speedmeasure": "Geschwindigkeitsmessung",
     "speedmeasures": "Geschwindigkeitsmessungen",

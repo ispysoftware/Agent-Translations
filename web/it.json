@@ -853,6 +853,8 @@
     "setup": "Configura",
     "since": "Dalle",
     "skipped": "Righe che non potevano essere lette: {0}",
+    "slow": "Le Analitiche sono in esecuzione lentamente su {0}. Le persone e i veicoli in movimento potrebbero non essere rilevati o conteggiati più di una volta. Attiva Usa GPU nelle impostazioni di Analitiche, riduci il carico su questo computer oppure verifica il frame rate della telecamera.",
+    "slowrate": "{0} al secondo, impostato su {1}",
     "speed": "Velocità",
     "speedmeasure": "Misurazione velocità",
     "speedmeasures": "Misurazioni della velocità",

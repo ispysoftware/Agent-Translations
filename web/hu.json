@@ -853,6 +853,8 @@
     "setup": "Beállítás",
     "since": "Kezdete:",
     "skipped": "Nem olvasható sorok: {0}",
+    "slow": "Az elemzés lassan fut ezen: {0}. A mozgó emberek és járművek kimaradhatnak, vagy a rendszer többször is megszámolhatja őket. Kapcsolja be a GPU használatát az Elemzés beállításaiban, csökkentse a számítógép terhelését, vagy ellenőrizze a kamera képkockasebességét.",
+    "slowrate": "{0} másodpercenként, beállítva: {1}",
     "speed": "Sebesség",
     "speedmeasure": "Sebességmérés",
     "speedmeasures": "Sebesség-mérések",

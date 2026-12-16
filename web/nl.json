@@ -853,6 +853,8 @@
     "setup": "Instellen",
     "since": "Sinds",
     "skipped": "Rijen die niet konden worden gelezen: {0}",
+    "slow": "Analytics wordt traag uitgevoerd op {0}. Mensen en voertuigen in beweging kunnen worden gemist of meer dan eenmaal geteld. Schakel GPU gebruiken in de Analytics-instellingen in, verlaag de belasting op deze computer, of controleer de beeldverversingssnelheid van de camera.",
+    "slowrate": "{0} per seconde, ingesteld op {1}",
     "speed": "Snelheid",
     "speedmeasure": "Snelheidsmeting",
     "speedmeasures": "Snelheidsmetingen",

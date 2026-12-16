@@ -853,6 +853,8 @@
     "setup": "Podesi",
     "since": "Od",
     "skipped": "Redovi koji nisu mogli biti pročitani: {0}",
+    "slow": "Analitika se sporo izvršava na {0}. Ljudi i vozila u kretanju mogu biti preskočeni ili prebrojani više puta. Uključite Koristi GPU u postavkama Analitike, smanjite opterećenje na ovom računaru ili proverite broj sličica u sekundi kamere",
+    "slowrate": "{0} u sekundi, podešeno na {1}",
     "speed": "Brzina",
     "speedmeasure": "Mjerenje brzine",
     "speedmeasures": "Mjerenja brzine",

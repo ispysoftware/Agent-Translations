@@ -853,6 +853,8 @@
     "setup": "Konfigurer",
     "since": "Siden",
     "skipped": "Rader som ikke kunne leses: {0}",
+    "slow": "Analyse kjører sakte på {0}. Personer og kjøretøy i bevegelse kan bli oversett eller talt mer enn en gang. Slå på Bruk GPU i innstillingene for Analyse, reduser belastningen på denne datamaskinen, eller kontroller bildefrekvensen på kameraet",
+    "slowrate": "{0} per sekund, satt til {1}",
     "speed": "Hastighet",
     "speedmeasure": "Hastighetsmåling",
     "speedmeasures": "Hastighetsmålinger",
