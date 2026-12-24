@@ -23,7 +23,7 @@ FOREIGN_SCRIPT = re.compile(r'[Ѐ-ӿ؀-ۿऀ-ॿঀ-৿぀-ヿ一-鿿가-힯]')
 
 EXPECTED_NAMES = {
     'ar': 'عربي', 'be': 'Беларуская', 'bn': 'বাংলা', 'cs': 'Čeština', 'da': 'Dansk', 'de': 'Deutsch',
-    'es': 'Español', 'fa': 'فارسی', 'fi': 'Suomi', 'fr': 'Français', 'hi': 'हिंदी',
+    'es': 'Español', 'fa': 'فارسی', 'fi': 'Suomi', 'fr': 'Français', 'he': 'עברית', 'hi': 'हिंदी',
     'hu': 'Magyar', 'id': 'Bahasa Indonesia', 'it': 'Italiano', 'ja': '日本',
     'ko': '한국어', 'nl': 'Nederlands', 'nb': 'Norsk', 'pl': 'Polski',
     'pt': 'Português', 'ru': 'Русский', 'sr': 'Srpski', 'sv': 'Svenska', 'tr': 'Türkçe',

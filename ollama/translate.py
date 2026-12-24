@@ -61,6 +61,7 @@ LANGUAGES = {
     "fa": ("Farsi (Persian)", "فارسی"),
     "fi": ("Finnish", "Suomi"),
     "fr": ("French (France)", "Français"),
+    "he": ("Hebrew", "עברית"),
     "hi": ("Hindi", "हिंदी"),
     "hu": ("Hungarian", "Magyar"),
     "id": ("Indonesian", "Bahasa Indonesia"),
