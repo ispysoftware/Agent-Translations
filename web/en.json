@@ -1771,6 +1771,7 @@
   "v": {
     "antispamfailed": "Spam check failed. Please reload the web page",
     "attempts": "Too many attempts",
+    "attemptswait": "Too many attempts. Try again in [COUNT] minutes",
     "codeinvalid": "Code Invalid",
     "codenotfound": "Code not found",
     "completefields": "Please complete all fields",
