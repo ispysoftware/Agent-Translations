@@ -1077,6 +1077,7 @@
   "downloadcomplete": "Nedladdning klar",
   "downloadconfig": "Ladda ner konfiguration",
   "downloaddevices": "Ladda ner enheter",
+  "downloadfailed": "Nedladdning misslyckades. Kontrollera serverloggen",
   "downloading": "Laddar ner",
   "downloadlayouts": "Ladda ner layouter",
   "downloads": "Nedladdningar",
@@ -1771,6 +1772,7 @@
   "v": {
     "antispamfailed": "Spamkontrollen misslyckades. Ladda om webbsidan",
     "attempts": "För många försök",
+    "attemptswait": "För många försök. Försök igen om [COUNT] minuter",
     "codeinvalid": "Ogiltig kod",
     "codenotfound": "Koden hittades inte",
     "completefields": "Vänligen fyll i alla fält",

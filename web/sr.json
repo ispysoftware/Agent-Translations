@@ -1077,6 +1077,7 @@
   "downloadcomplete": "Preuzimanje završeno",
   "downloadconfig": "Preuzmi konfiguraciju",
   "downloaddevices": "Preuzmi uređaje",
+  "downloadfailed": "Preuzimanje nije uspjelo. Provjerite evidenciju servera",
   "downloading": "Preuzimanje",
   "downloadlayouts": "Preuzmi rasporede",
   "downloads": "Preuzimanja",
@@ -1771,6 +1772,7 @@
   "v": {
     "antispamfailed": "Provjera neželjene pošte nije uspjela. Ponovo učitajte web stranicu",
     "attempts": "Previše pokušaja",
+    "attemptswait": "Previše pokušaja. Pokušajte ponovo za [COUNT] minuta",
     "codeinvalid": "Kôd nije ispravan",
     "codenotfound": "Kôd nije pronađen",
     "completefields": "Popunite sva polja",

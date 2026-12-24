@@ -1077,6 +1077,7 @@
   "downloadcomplete": "Nedlasting fullført",
   "downloadconfig": "Last ned konfigurasjon",
   "downloaddevices": "Last ned enheter",
+  "downloadfailed": "Nedlasting mislyktes. Kontroller serverloggen",
   "downloading": "Laster ned",
   "downloadlayouts": "Last ned oppsett",
   "downloads": "Nedlastinger",
@@ -1771,6 +1772,7 @@
   "v": {
     "antispamfailed": "Spam-kontroll feilet. Vennligst last inn nettsiden på nytt",
     "attempts": "For mange forsøk",
+    "attemptswait": "For mange forsøk. Prøv igjen om [COUNT] minutter",
     "codeinvalid": "Ugyldig kode",
     "codenotfound": "Koden ble ikke funnet",
     "completefields": "Vennligst fyll ut alle felt",

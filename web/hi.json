@@ -1077,6 +1077,7 @@
   "downloadcomplete": "डाउनलोड पूरा हुआ",
   "downloadconfig": "कॉन्फ़िगरेशन डाउनलोड करें",
   "downloaddevices": "डिवाइस डाउनलोड करें",
+  "downloadfailed": "डाउनलोड विफल। सर्वर लॉग जांचें",
   "downloading": "डाउनलोड हो रहा है",
   "downloadlayouts": "लेआउट डाउनलोड करें",
   "downloads": "डाउनलोड",
@@ -1771,6 +1772,7 @@
   "v": {
     "antispamfailed": "स्पैम चेक विफल रहा। कृपया वेब पेज को रीलोड करें",
     "attempts": "बहुत अधिक प्रयास",
+    "attemptswait": "बहुत अधिक प्रयास। [COUNT] मिनट में पुनः प्रयास करें",
     "codeinvalid": "कोड अमान्य है",
     "codenotfound": "कोड नहीं मिला",
     "completefields": "कृपया सभी फ़ील्ड भरें",

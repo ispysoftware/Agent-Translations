@@ -1077,6 +1077,7 @@
   "downloadcomplete": "ダウンロード完了",
   "downloadconfig": "構成のダウンロード",
   "downloaddevices": "デバイスのダウンロード",
+  "downloadfailed": "ダウンロードに失敗しました。サーバーログを確認してください",
   "downloading": "ダウンロード中",
   "downloadlayouts": "レイアウトのダウンロード",
   "downloads": "ダウンロード",
@@ -1771,6 +1772,7 @@
   "v": {
     "antispamfailed": "スパムチェックに失敗しました。ウェブページを再読み込みしてください",
     "attempts": "試行回数が多すぎます",
+    "attemptswait": "試行回数が多すぎます。[COUNT]分後に再度お試しください",
     "codeinvalid": "コードが無効です",
     "codenotfound": "コードが見つかりません",
     "completefields": "すべてのフィールドを入力してください",

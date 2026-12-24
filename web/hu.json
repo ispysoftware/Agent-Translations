@@ -1077,6 +1077,7 @@
   "downloadcomplete": "Letöltés befejezve",
   "downloadconfig": "Konfiguráció letöltése",
   "downloaddevices": "Eszközök letöltése",
+  "downloadfailed": "A letöltés nem sikerült. Ellenőrizze a szerver naplóját",
   "downloading": "Letöltés folyamatban",
   "downloadlayouts": "Elrendezések letöltése",
   "downloads": "Letöltések",
@@ -1771,6 +1772,7 @@
   "v": {
     "antispamfailed": "A spamellenőrzés sikertelen. Töltse újra a weboldalt.",
     "attempts": "Túl sok próbálkozás",
+    "attemptswait": "Túl sok próbálkozás. Próbáld újra [COUNT] perc múlva",
     "codeinvalid": "Érvénytelen kód",
     "codenotfound": "Kód nem található",
     "completefields": "Kérjük, töltse ki az összes mezőt",

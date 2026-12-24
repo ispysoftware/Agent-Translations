@@ -1077,6 +1077,7 @@
   "downloadcomplete": "Pobieranie zakończone",
   "downloadconfig": "Pobierz konfigurację",
   "downloaddevices": "Pobierz urządzenia",
+  "downloadfailed": "Pobieranie nie powiodło się. Sprawdź dziennik serwera",
   "downloading": "Pobieranie...",
   "downloadlayouts": "Pobierz układy",
   "downloads": "Pobrane pliki",
@@ -1771,6 +1772,7 @@
   "v": {
     "antispamfailed": "Błąd sprawdzania spamu. Proszę odświeżyć stronę internetową",
     "attempts": "Zbyt wiele prób",
+    "attemptswait": "Zbyt wiele prób. Spróbuj ponownie za [COUNT] minut",
     "codeinvalid": "Nieprawidłowy kod",
     "codenotfound": "Nie znaleziono kodu",
     "completefields": "Proszę uzupełnić wszystkie pola",

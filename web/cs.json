@@ -1077,6 +1077,7 @@
   "downloadcomplete": "Stažení dokončeno",
   "downloadconfig": "Stáhnout konfiguraci",
   "downloaddevices": "Stáhnout zařízení",
+  "downloadfailed": "Stažení se nezdařilo. Zkontrolujte protokol serveru",
   "downloading": "Stahování...",
   "downloadlayouts": "Stáhnout rozvržení",
   "downloads": "Stažené soubory",
@@ -1771,6 +1772,7 @@
   "v": {
     "antispamfailed": "Kontrola spamu selhala. Prosím, obnovte stránku",
     "attempts": "Příliš mnoho pokusů",
+    "attemptswait": "Příliš mnoho pokusů. Zkuste to znovu za [COUNT] minut",
     "codeinvalid": "Neplatný kód",
     "codenotfound": "Kód nebyl nalezen",
     "completefields": "Prosím, vyplňte všechna pole",

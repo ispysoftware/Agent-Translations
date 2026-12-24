@@ -1077,6 +1077,7 @@
   "downloadcomplete": "Download abgeschlossen",
   "downloadconfig": "Konfiguration herunterladen",
   "downloaddevices": "Geräte herunterladen",
+  "downloadfailed": "Herunterladen fehlgeschlagen. Überprüfen Sie das Serverprotokoll",
   "downloading": "Wird heruntergeladen",
   "downloadlayouts": "Layouts herunterladen",
   "downloads": "Downloads",
@@ -1771,6 +1772,7 @@
   "v": {
     "antispamfailed": "Spam-Prüfung fehlgeschlagen. Bitte die Webseite neu laden",
     "attempts": "Zu viele Versuche",
+    "attemptswait": "Zu viele Versuche. Versuchen Sie es in [COUNT] Minuten erneut",
     "codeinvalid": "Code ungültig",
     "codenotfound": "Code nicht gefunden",
     "completefields": "Bitte alle Felder ausfüllen",

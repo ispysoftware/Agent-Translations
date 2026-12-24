@@ -1077,6 +1077,7 @@
   "downloadcomplete": "اكتمل التنزيل",
   "downloadconfig": "تنزيل الإعدادات",
   "downloaddevices": "تنزيل الأجهزة",
+  "downloadfailed": "فشل التنزيل. تحقق من سجل الخادم",
   "downloading": "جارٍ التنزيل",
   "downloadlayouts": "تنزيل المخططات",
   "downloads": "التنزيلات",
@@ -1771,6 +1772,7 @@
   "v": {
     "antispamfailed": "فشل فحص البريد العشوائي. يرجى إعادة تحميل صفحة الويب",
     "attempts": "محاولات كثيرة جداً",
+    "attemptswait": "محاولات كثيرة جداً. حاول مرة أخرى بعد [COUNT] دقائق",
     "codeinvalid": "الرمز غير صالح",
     "codenotfound": "الرمز غير موجود",
     "completefields": "يرجى إكمال جميع الحقول",

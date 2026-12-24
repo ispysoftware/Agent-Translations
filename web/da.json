@@ -1077,6 +1077,7 @@
   "downloadcomplete": "Download fuldført",
   "downloadconfig": "Download konfiguration",
   "downloaddevices": "Download enheder",
+  "downloadfailed": "Download mislykkedes. Kontroller serverloggen",
   "downloading": "Downloader",
   "downloadlayouts": "Download layouts",
   "downloads": "Downloads",
@@ -1771,6 +1772,7 @@
   "v": {
     "antispamfailed": "Spam-tjek mislykkedes. Venligst genindlæs websiden",
     "attempts": "For mange forsøg",
+    "attemptswait": "For mange forsøg. Prøv igen om [COUNT] minutter",
     "codeinvalid": "Ugyldig kode",
     "codenotfound": "Kode ikke fundet",
     "completefields": "Venligst udfyld alle felter",

@@ -1077,6 +1077,7 @@
   "downloadcomplete": "下載完成",
   "downloadconfig": "下載設定檔",
   "downloaddevices": "下載裝置",
+  "downloadfailed": "下載失敗。請檢查伺服器日誌",
   "downloading": "正在下載",
   "downloadlayouts": "下載佈局",
   "downloads": "下載項目",
@@ -1771,6 +1772,7 @@
   "v": {
     "antispamfailed": "垃圾郵件檢查失敗。請重新載入網頁",
     "attempts": "嘗試次數過多",
+    "attemptswait": "嘗試次數過多。請在 [COUNT] 分鐘後重試",
     "codeinvalid": "代碼無效",
     "codenotfound": "找不到代碼",
     "completefields": "請填寫所有欄位",

@@ -1077,6 +1077,7 @@
   "downloadcomplete": "Unduhan selesai",
   "downloadconfig": "Unduh konfigurasi",
   "downloaddevices": "Unduh perangkat",
+  "downloadfailed": "Unduhan gagal. Periksa log server",
   "downloading": "Mengunduh",
   "downloadlayouts": "Unduh tata letak",
   "downloads": "Unduhan",
@@ -1771,6 +1772,7 @@
   "v": {
     "antispamfailed": "Pemeriksaan spam gagal. Silakan muat ulang halaman web",
     "attempts": "Terlalu banyak percobaan",
+    "attemptswait": "Terlalu banyak percobaan. Coba lagi dalam [COUNT] menit",
     "codeinvalid": "Kode tidak valid",
     "codenotfound": "Kode tidak ditemukan",
     "completefields": "Silakan lengkapi semua kolom",

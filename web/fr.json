@@ -1077,6 +1077,7 @@
   "downloadcomplete": "Téléchargement terminé",
   "downloadconfig": "Télécharger la configuration",
   "downloaddevices": "Télécharger des appareils",
+  "downloadfailed": "Le téléchargement a échoué. Consultez le journal du serveur",
   "downloading": "Téléchargement",
   "downloadlayouts": "Télécharger les mises en page",
   "downloads": "Téléchargements",
@@ -1771,6 +1772,7 @@
   "v": {
     "antispamfailed": "La vérification du spam a échouée. Veuillez recharger la page Web",
     "attempts": "Trop de tentatives",
+    "attemptswait": "Trop de tentatives. Réessayez dans [COUNT] minutes",
     "codeinvalid": "Code invalide",
     "codenotfound": "Code non trouvé",
     "completefields": "Veuillez renseigner tous les champs",

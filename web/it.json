@@ -1077,6 +1077,7 @@
   "downloadcomplete": "Download completato",
   "downloadconfig": "Scarica configurazione",
   "downloaddevices": "Scarica dispositivi",
+  "downloadfailed": "Download non riuscito. Controlla il registro del server",
   "downloading": "Download in corso",
   "downloadlayouts": "Scarica layout",
   "downloads": "Download",
@@ -1771,6 +1772,7 @@
   "v": {
     "antispamfailed": "Controllo spam fallito. Ricaricare la pagina web",
     "attempts": "Troppi tentativi",
+    "attemptswait": "Troppi tentativi. Riprova tra [COUNT] minuti",
     "codeinvalid": "Codice non valido",
     "codenotfound": "Codice non trovato",
     "completefields": "Compilare tutti i campi",

@@ -1077,6 +1077,7 @@
   "downloadcomplete": "다운로드 완료",
   "downloadconfig": "구성 다운로드",
   "downloaddevices": "장치 다운로드",
+  "downloadfailed": "다운로드에 실패했습니다. 서버 로그를 확인하세요",
   "downloading": "다운로딩 중",
   "downloadlayouts": "레이아웃 다운로드",
   "downloads": "다운로드",
@@ -1771,6 +1772,7 @@
   "v": {
     "antispamfailed": "스팸 확인에 실패했습니다. 웹 페이지를 다시 로드하세요",
     "attempts": "시도 횟수가 너무 많습니다",
+    "attemptswait": "너무 많은 시도입니다. [COUNT]분 후 다시 시도하세요",
     "codeinvalid": "코드が無効입니다",
     "codenotfound": "코드를 찾을 수 없습니다",
     "completefields": "모든 필드를 입력해 주세요",
