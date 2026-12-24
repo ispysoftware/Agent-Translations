@@ -1077,6 +1077,7 @@
   "downloadcomplete": "Download Complete",
   "downloadconfig": "Download Configuration",
   "downloaddevices": "Download Devices",
+  "downloadfailed": "Download failed. Check the server log",
   "downloading": "Downloading",
   "downloadlayouts": "Download Layouts",
   "downloads": "Downloads",
